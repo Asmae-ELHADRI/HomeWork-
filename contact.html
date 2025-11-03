@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - MovieHub</title>
+  <link rel="stylesheet" href="style-contact.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  </head>
+<body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <h2>🎬 PopCorn-Ark-x</h2>
+        </div>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link">À propos</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link active">Contact</a>
+          </li>
+        </ul>
+        <div class="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+  
+    <header class="page-header">
+      <div class="container">
+        <h1>Contactez-nous</h1>
+        <p>Nous aimerions avoir de vos nouvelles</p>
+      </div>
+    </header>
+  
+    <main>
+      <section class="contact-section">
+       
+            
+            <div class="contact-form-container">
+              <form class="contact-form" id="contactForm">
+                <h2>Envoyez-nous un Message</h2>
+                
+                <div class="form-group">
+                  <label for="name">Nom complet *</label>
+                  <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="email">Email *</label>
+                  <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="subject">Sujet *</label>
+                  <select id="subject" name="subject" required>
+                    <option value="">Sélectionnez un sujet</option>
+                    <option value="question">Question générale</option>
+                    <option value="suggestion">Suggestion de film</option>
+                    <option value="bug">Signaler un problème</option>
+                    <option value="partnership">Partenariat</option>
+                    <option value="other">Autre</option>
+                  </select>
+                </div>
+                
+                <div class="form-group">
+                  <label for="message">Message *</label>
+                  <textarea id="message" name="message" rows="6" required placeholder="Dites-nous tout..."></textarea>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                  <input type="checkbox" id="newsletter" name="newsletter">
+                  <label for="newsletter">Je souhaite recevoir la newsletter PopCorn-Ark-x</label>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                  <i class="fas fa-paper-plane"></i>
+                  Envoyer le Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+  
+     
+    </main>
+        <footer class="footer">
+            <div class="footer-content">
+              
+              <div class="footer-section">
+                <h2>Suivez-nous</h2>
+                <div class="social-links">
+                  <a href="#"><i class="fab fa-facebook"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="container">
+              <div class="contact-content">
+                <div class="contact-info">
+                  <h3>Restons en Contact</h3>
+                  </div>
+                </div>
+            
+          </footer>
+      <div class="footer-bottom">
+        <p>&copy; 2025 PopCorn-Ark-x Fait avec ❤️ par Team Awesome</p>
+      </div>
+    </footer>
+    </body>
+    </html>

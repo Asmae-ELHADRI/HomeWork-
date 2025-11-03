@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">//L’attribut lang="en" précise que le contenu est en anglais, utile pour l’accessibilité et le SEO.
+<head>
+  <meta charset="UTF-8">//Indique l'encodage des caractères en UTF-8. Cela permet d'afficher correctement tous les caractères (accents, emojis, etc.).
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">//Rend la page responsive, c’est-à-dire adaptée à tous les écrans (mobiles, tablettes, etc.).
+  Cela fixe la largeur de la page à la largeur de l’écran et empêche le zoom par défaut.
+  <title>Our Favorite Movies 🎬</title>
+  <link rel="stylesheet" href="style.css">//Lie un fichier CSS externe (style.css) qui contient le style (couleurs, polices, mise en page...).
+</head>
+<body>
+<!-- //new -->
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <h2>🎬 PopCorn-Ark-x </h2>
+      </div>
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="index.html" class="nav-link">Accueil</a>
+        </li>
+        <li class="nav-item">
+          <a href="about.html" class="nav-link ">À propos</a>
+        </li>
+        <li class="nav-item">
+          <a href="contact.html" class="nav-link">Contact</a>
+        </li>
+      </ul>
+      <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+<!-- //end new -->
+<header>
+    <h1> Our Favorite Movies</h1>
+    <p>Discover the films our team loves the most!</p>
+  </header>
+  
+
+  <main id="movie-container"></main>
+  <!-- //ID "movie-container" : cela signifie que le JavaScript va  ajouter dynamiquement des films ici. -->
+
+
+  <footer>
+       <p>&copy; 2025 PopCorn-Ark-x. Fait avec ❤️ par Team Awesome</p>
+  </footer>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
